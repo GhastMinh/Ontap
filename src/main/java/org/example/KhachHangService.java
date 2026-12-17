@@ -15,8 +15,8 @@ public class KhachHangService {
         if(kh.getDiemTichLuy() < 0 || kh.getDiemTichLuy() > 10000){
             throw new IllegalArgumentException("Ko hop le");
         }
-        for (KhachHang cus : dskh){
-            if(cus.getMaKH().equals(kh.getMaKH())){
+        for (KhachHang cux : dskh){
+            if(cux.getMaKH().equals(kh.getMaKH())){
                 throw new IllegalArgumentException("Ko hop le");
             }
         }
